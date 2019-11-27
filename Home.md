@@ -3,4 +3,4 @@
 Bienvenidos a la wiki de avengers
 
 
-Siga los pasos de 
+[Instalacion](Instalacion)
